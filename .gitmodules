@@ -7,3 +7,6 @@
 [submodule "components/Devices/A52q"]
 	path = components/Devices/A52q
 	url = https://github.com/arminask/windows_oem_samsung_a52q
+[submodule "components/QC7125"]
+	path = components/QC7125
+	url = https://github.com/woa-miatoll/windows_silicon_qcom_rennell
