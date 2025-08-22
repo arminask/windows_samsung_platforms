@@ -1,0 +1,6 @@
+[Drivers]
+\components\ANYSOC\Support\Desktop=""
+\components\QC7125=""
+
+[Apps]
+\apps\IPA=""
